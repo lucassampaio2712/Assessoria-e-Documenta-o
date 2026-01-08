@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Viagem Sem Estresse - Assessoria Premium</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Theme Config -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f4c025",
+                        "primary-hover": "#d9a818",
+                        "background-light": "#f8f8f5",
+                        "background-dark": "#181611", 
+                        "surface-dark": "#221e16",
+                        "accent-green": "#e8f5e9", // Soft green touch
+                        "accent-green-text": "#81c784", // Soft green text
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem", 
+                        "lg": "0.75rem", 
+                        "xl": "1rem", 
+                        "2xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Manrope', sans-serif;
+        }
+        /* Custom scrollbar for premium feel */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #181611;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #393528;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #f4c025;
+        }
+        .hero-gradient {
+            background: linear-gradient(180deg, rgba(24,22,17,0) 0%, rgba(24,22,17,1) 100%);
+        }
+        .glass-badge {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-white antialiased selection:bg-primary selection:text-background-dark">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<!-- Navbar -->
+<header class="fixed top-0 left-0 right-0 z-50 w-full border-b border-white/5 bg-background-dark/80 backdrop-blur-md">
+<div class="mx-auto flex h-20 max-w-[1280px] items-center justify-between px-6 lg:px-10">
+<div class="flex items-center gap-3">
+<div class="flex size-10 items-center justify-center rounded-xl bg-primary/10 text-primary">
+<span class="material-symbols-outlined text-2xl">pets</span>
+</div>
+<span class="text-lg font-bold tracking-tight text-white">Viagem Sem Estresse</span>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-sm font-medium text-gray-300 hover:text-white transition-colors" href="#">Início</a>
+<a class="text-sm font-medium text-gray-300 hover:text-white transition-colors" href="#">Serviços</a>
+<a class="text-sm font-medium text-gray-300 hover:text-white transition-colors" href="#">Depoimentos</a>
+<a class="text-sm font-medium text-gray-300 hover:text-white transition-colors" href="#">Sobre Nós</a>
+</nav>
+<div class="flex items-center gap-4">
+<a class="hidden lg:flex items-center gap-2 text-sm font-medium text-primary hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined text-lg">call</span>
+<span>(11) 99999-9999</span>
+</a>
+<button class="group flex h-10 items-center justify-center gap-2 rounded-lg bg-primary px-5 text-sm font-bold text-background-dark transition-all hover:bg-primary-hover hover:scale-105 active:scale-95">
+<span class="material-symbols-outlined text-xl">chat</span>
+<span class="hidden sm:inline">WhatsApp 24h</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex flex-1 flex-col pt-20">
+<!-- Hero Section -->
+<section class="relative flex flex-1 items-center justify-center py-12 lg:py-24">
+<div class="mx-auto flex max-w-[1280px] flex-col-reverse gap-12 px-6 lg:flex-row lg:items-center lg:px-10">
+<!-- Text Content -->
+<div class="flex flex-1 flex-col items-start gap-8 lg:max-w-[50%]">
+<!-- Trust Badge -->
+<div class="glass-badge inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-medium text-gray-200 shadow-sm animate-fade-in-up">
+<span class="flex items-center text-primary">
+<span class="material-symbols-outlined text-lg leading-none filled">star</span>
+<span class="material-symbols-outlined text-lg leading-none filled">star</span>
+<span class="material-symbols-outlined text-lg leading-none filled">star</span>
+<span class="material-symbols-outlined text-lg leading-none filled">star</span>
+<span class="material-symbols-outlined text-lg leading-none filled">star</span>
+</span>
+<span class="border-l border-white/20 pl-2">Avaliação 5,0 (23 avaliações)</span>
+</div>
+<!-- Headline -->
+<div class="flex flex-col gap-4">
+<h1 class="font-display text-4xl font-extrabold leading-[1.1] tracking-tight text-white sm:text-5xl md:text-6xl lg:text-[3.5rem]">
+                                Sua Viagem Internacional com Pet, <span class="text-primary">Sem Estresse.</span>
+</h1>
+<p class="max-w-[540px] text-lg leading-relaxed text-gray-400">
+                                Assessoria completa para o <span class="text-white">Certificado Veterinário Internacional (CVI)</span>. Garantimos a segurança do seu melhor amigo e a tranquilidade do seu embarque, com luxo e atenção aos detalhes.
+                            </p>
+</div>
+<!-- CTAs -->
+<div class="flex w-full flex-col gap-4 sm:flex-row sm:items-center pt-2">
+<button class="relative flex h-14 items-center justify-center gap-2 overflow-hidden rounded-xl bg-primary px-8 text-base font-bold text-background-dark shadow-lg shadow-primary/20 transition-all hover:bg-primary-hover hover:shadow-primary/30 active:scale-95 sm:min-w-[240px]">
+<span>Quero viajar com meu pet</span>
+<span class="material-symbols-outlined text-xl">arrow_forward</span>
+</button>
+<button class="flex h-14 items-center justify-center gap-2 rounded-xl border border-white/10 bg-white/5 px-6 text-base font-bold text-white backdrop-blur-sm transition-all hover:bg-white/10 hover:border-white/20 sm:min-w-[200px]">
+<span class="material-symbols-outlined text-accent-green-text">chat</span>
+<span>Falar no WhatsApp 24h</span>
+</button>
+</div>
+<!-- Trust indicators -->
+<div class="flex items-center gap-6 pt-4 text-xs font-medium text-gray-500 uppercase tracking-widest">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-lg text-primary/60">verified_user</span>
+<span>100% Seguro</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-lg text-primary/60">flight_takeoff</span>
+<span>Todas as Cias Aéreas</span>
+</div>
+</div>
+</div>
+<!-- Hero Image -->
+<div class="relative flex flex-1 items-center justify-center lg:justify-end">
+<!-- Decorative Elements -->
+<div class="absolute -top-10 -right-10 h-64 w-64 rounded-full bg-primary/20 blur-[100px]"></div>
+<div class="absolute bottom-0 left-0 h-40 w-40 rounded-full bg-accent-green-text/10 blur-[80px]"></div>
+<div class="relative w-full max-w-[600px] aspect-[4/5] md:aspect-square lg:aspect-[4/5] overflow-hidden rounded-2xl md:rounded-[2rem] border border-white/10 shadow-2xl">
+<!-- Dark Overlay for better text contrast if needed, mostly stylistic here -->
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark/60 via-transparent to-transparent z-10"></div>
+<div class="h-full w-full bg-cover bg-center transition-transform duration-700 hover:scale-105" data-alt="Cute dog looking out of an airport window or car window, representing travel" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDr8gxbzbb38HDCi_MckCp91W-4EJt24jmg-jYX3H-bn_Dv50_6ehkKSJBkfzVrNKdlbbW9nYKeBld0GoHUZdePUOTSmEf88VhFKiQNh5I5ttHqFVxPxR5J4xV8LOTmMlEpX9g5ApLk9x1Arw8xq_hHUym9my5s2xDHi5tpaWAZAOD_JWr1b6IQOjFf03AyQz3mfSu5zq588Q9PLEBKwSC5fwVk6aY1Tq7gE1SVAv4vWSmo5xyekw3JLKYSxNh88nh8omq3uabkLs0');"></div>
+<!-- Floating Card -->
+<div class="absolute bottom-6 left-6 right-6 z-20 mx-auto rounded-xl bg-surface-dark/90 p-4 backdrop-blur-md border border-white/5 shadow-xl md:bottom-10 md:left-10 md:right-10 md:mx-0 md:w-auto md:max-w-xs">
+<div class="flex items-start gap-4">
+<div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-accent-green/10 text-accent-green-text">
+<span class="material-symbols-outlined">check_circle</span>
+</div>
+<div>
+<h3 class="text-sm font-bold text-white">Documentação Aprovada</h3>
+<p class="text-xs text-gray-400 mt-1">CVI emitido em tempo recorde para mais de 500 pets este ano.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+</main>
+</div>
+
+<!-- Hero Section with Feature Overview -->
+<section class="relative bg-background-dark py-16 md:py-24 overflow-hidden">
+<!-- Background Decoration -->
+<div class="absolute top-0 right-0 w-1/3 h-full bg-gradient-to-l from-[#2a261a] to-transparent opacity-30 pointer-events-none"></div>
+<div class="absolute bottom-0 left-0 w-96 h-96 bg-primary/5 rounded-full blur-[128px] pointer-events-none"></div>
+<div class="max-w-[1200px] mx-auto px-6 lg:px-10 relative z-10">
+<div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+<!-- Text Content -->
+<div class="flex flex-col gap-8">
+<div class="flex flex-col gap-4">
+<span class="text-primary font-bold tracking-widest text-xs uppercase">Por Que Somos Diferentes</span>
+<h1 class="text-white font-display text-4xl md:text-5xl lg:text-6xl font-bold leading-tight tracking-tight">
+                                Excelência em <br/>
+<span class="text-primary">Cada Milha</span>
+</h1>
+<p class="text-text-secondary text-lg leading-relaxed max-w-lg mt-2">
+                                Viajar com seu pet exige mais do que apenas documentos. Exige precisão, antecipação e um cuidado obsessivo com a segurança. Transformamos burocracia em tranquilidade.
+                            </p>
+</div>
+<div class="flex flex-col sm:flex-row gap-4">
+<button class="flex items-center justify-center rounded-lg h-12 px-8 bg-primary hover:bg-yellow-400 transition-all text-background-dark font-bold text-base shadow-lg shadow-primary/20">
+                                Consultar Especialista
+                            </button>
+<button class="flex items-center justify-center rounded-lg h-12 px-8 border border-card-border hover:border-primary/50 text-white font-medium text-base transition-all bg-white/5 hover:bg-white/10 backdrop-blur-sm">
+                                Conhecer Processo
+                            </button>
+</div>
+<!-- Mini Stats -->
+<div class="flex items-center gap-8 pt-6 border-t border-white/10 mt-2">
+<div>
+<p class="text-3xl font-bold text-white">100%</p>
+<p class="text-xs text-text-secondary uppercase tracking-wider mt-1">Aprovação CVI</p>
+</div>
+<div class="w-px h-10 bg-white/10"></div>
+<div>
+<p class="text-3xl font-bold text-white">5k+</p>
+<p class="text-xs text-text-secondary uppercase tracking-wider mt-1">Pets Embarcados</p>
+</div>
+</div>
+</div>
+<!-- Visual Grid / Feature Highlights -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4 md:gap-6">
+<!-- Card 1: Concierge 24h -->
+<div class="group p-6 rounded-xl bg-card-dark border border-card-border hover:border-primary/50 transition-all duration-300 hover:-translate-y-1 relative overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-br from-white/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+<div class="flex flex-col gap-4 relative z-10">
+<div class="w-12 h-12 rounded-lg bg-background-dark flex items-center justify-center text-primary border border-white/5 shadow-inner">
+<span class="material-symbols-outlined text-2xl">schedule</span>
+</div>
+<div>
+<h3 class="text-white text-lg font-bold mb-2 group-hover:text-primary transition-colors">Concierge 24h</h3>
+<p class="text-text-secondary text-sm leading-relaxed">
+                                        Atendimento humanizado disponível em qualquer fuso horário para resolver imprevistos instantaneamente.
+                                    </p>
+</div>
+</div>
+</div>
+<!-- Card 2: Zero Errors (Highlighted) -->
+<div class="group p-6 rounded-xl bg-card-dark border border-primary/40 shadow-[0_0_30px_-10px_rgba(244,192,37,0.15)] hover:border-primary transition-all duration-300 hover:-translate-y-1 relative sm:translate-y-8">
+<div class="absolute top-3 right-3">
+<span class="flex h-3 w-3">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-3 w-3 bg-primary"></span>
+</span>
+</div>
+<div class="flex flex-col gap-4">
+<div class="w-12 h-12 rounded-lg bg-primary flex items-center justify-center text-background-dark font-bold shadow-lg">
+<span class="material-symbols-outlined text-2xl">verified_user</span>
+</div>
+<div>
+<h3 class="text-white text-lg font-bold mb-2">Índice Zero de Erros</h3>
+<p class="text-text-secondary text-sm leading-relaxed">
+                                        Nossos protocolos rigorosos de tripla checagem garantem a aprovação do CVI sem riscos de quarentena.
+                                    </p>
+</div>
+</div>
+</div>
+<!-- Card 3: Full Service -->
+<div class="group p-6 rounded-xl bg-card-dark border border-card-border hover:border-primary/50 transition-all duration-300 hover:-translate-y-1 relative overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-br from-white/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+<div class="flex flex-col gap-4 relative z-10">
+<div class="w-12 h-12 rounded-lg bg-background-dark flex items-center justify-center text-primary border border-white/5 shadow-inner">
+<span class="material-symbols-outlined text-2xl">flight_takeoff</span>
+</div>
+<div>
+<h3 class="text-white text-lg font-bold mb-2 group-hover:text-primary transition-colors">Full-Service</h3>
+<p class="text-text-secondary text-sm leading-relaxed">
+                                        Do check-in VIP ao desembarque seguro no destino, monitoramos cada etapa da jornada do seu pet.
+                                    </p>
+</div>
+</div>
+</div>
+<!-- Card 4: Veterinary Expertise -->
+<div class="group p-6 rounded-xl bg-card-dark border border-card-border hover:border-primary/50 transition-all duration-300 hover:-translate-y-1 relative sm:translate-y-8 overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-br from-white/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+<div class="flex flex-col gap-4 relative z-10">
+<div class="w-12 h-12 rounded-lg bg-background-dark flex items-center justify-center text-primary border border-white/5 shadow-inner">
+<span class="material-symbols-outlined text-2xl">medical_services</span>
+</div>
+<div>
+<h3 class="text-white text-lg font-bold mb-2 group-hover:text-primary transition-colors">Expertise Veterinária</h3>
+<p class="text-text-secondary text-sm leading-relaxed">
+                                        Não somos apenas despachantes. Nossa equipe técnica domina a legislação sanitária internacional.
+                                    </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Visual Context Section -->
+<section class="py-20 bg-[#12100c]">
+<div class="max-w-[1200px] mx-auto px-6 lg:px-10">
+<div class="relative rounded-2xl overflow-hidden min-h-[400px] md:min-h-[500px] flex items-center justify-center">
+<!-- Image with overlay -->
+<img alt="Close up of a calm cat looking out a window with soft lighting" class="absolute inset-0 w-full h-full object-cover opacity-60" data-alt="Close up of a calm cat looking out a window with soft lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCP9M-ATyA-1P9O9-roLDjf1GttV9ZYs2LVVT5rbgRMTqXfYZYhQKfrVKc6nl0G3MmsYLNGvWf-tfsURNQexYLki40a9LA4d0LjPZC3M6Olm_Oyr0rWLRNG0t7Vbpw4hrydLDtT0I3qaaVOK_lafJdGf72DfJyh83-ydqh1iAHXMPFEouQ66zdpXVSX2pRwxl_yyZ7BSks0tugjSyjq90KGqmi0_96vU-OlPtoinOfFw4ObpX9O8NuzCaFoym2tgUiM5kscTgPFMjQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark via-background-dark/60 to-transparent"></div>
+<div class="relative z-10 text-center max-w-2xl px-4">
+<div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 backdrop-blur-md border border-white/10 mb-6">
+<span class="material-symbols-outlined text-primary text-sm">workspace_premium</span>
+<span class="text-white text-xs font-bold tracking-wide uppercase">Standard Ouro de Qualidade</span>
+</div>
+<h2 class="text-3xl md:text-4xl font-display font-bold text-white mb-6">
+                            Para quem valoriza o <span class="text-primary italic">bem-estar</span> acima de tudo.
+                        </h2>
+<p class="text-gray-300 text-lg mb-8">
+                            Entendemos que seu pet é família. Nossa missão é prover uma experiência de viagem tão confortável para eles quanto é para você.
+                        </p>
+<button class="inline-flex items-center gap-2 text-primary font-bold hover:text-white transition-colors group">
+                            Conheça nossos casos de sucesso
+                            <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+
+<div class="relative flex flex-col w-full overflow-x-hidden">
+<!-- Main Content Container -->
+<main class="flex-grow flex flex-col justify-center py-16 md:py-24 px-4 sm:px-8 md:px-16 lg:px-24">
+<!-- Section Header -->
+<div class="max-w-7xl mx-auto w-full mb-12 text-center">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 border border-primary/20 text-primary text-xs font-bold uppercase tracking-wider mb-4">
+<span class="material-symbols-outlined text-sm">verified</span>
+                    Depoimentos Reais
+                </div>
+<h2 class="text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight text-white mb-4">
+                    Experiências de quem <span class="text-primary">viajou com segurança.</span>
+</h2>
+<p class="text-text-secondary text-lg max-w-2xl mx-auto font-light">
+                    Veja como ajudamos famílias a se reunirem ao redor do mundo, garantindo conforto e tranquilidade para seus pets.
+                </p>
+</div>
+<!-- Testimonials Carousel/Grid -->
+<div class="max-w-full mx-auto w-full relative group/carousel">
+<!-- Large Background Quote Decoration -->
+<div class="absolute -top-10 -left-10 text-primary/5 select-none pointer-events-none z-0">
+<span class="material-symbols-outlined text-[200px] leading-none">format_quote</span>
+</div>
+<!-- Scrollable Container -->
+<div class="flex overflow-x-auto gap-6 pb-8 snap-x snap-mandatory hide-scrollbar relative z-10 px-4 md:px-0">
+<!-- Review Card 1 -->
+<div class="min-w-[300px] md:min-w-[380px] max-w-[400px] flex-shrink-0 snap-center bg-card-dark border border-white/5 rounded-2xl p-8 flex flex-col gap-6 shadow-xl hover:border-primary/30 transition-colors duration-300">
+<div class="flex items-center gap-4">
+<div class="relative">
+<div class="bg-center bg-no-repeat bg-cover rounded-full w-14 h-14 ring-2 ring-primary/20" data-alt="Portrait of Ana Souza" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBD5Z_1jZV3-ccKl956Jpr3BeFGURaD8DUAhqCYqYelwkk2EWYOvTCgrcxa50ei5DPzNuNEwlHSKaCFlct26bUTf_3jM6APV-aED1MahXOcgtAvi50Oq9CgRp-UA-5v3-X6lsbcD6yQ5pzFFmuYYxSetTf4lePNagfGHdMOa2IEVJHS5FMfHlNw0MnY-dt5l-Mgpaz7DblA0VxMtLky4twhQ3FyhZ-6ThlzoPTPCrd1nU8aSE1tn86G7etNPb3ZGR7HRculC2b3pbM");'>
+</div>
+<div class="absolute -bottom-1 -right-1 bg-primary text-background-dark rounded-full p-1 flex items-center justify-center w-6 h-6 shadow-sm">
+<span class="material-symbols-outlined text-[14px]">pets</span>
+</div>
+</div>
+<div>
+<h3 class="text-white text-lg font-bold leading-tight">Ana Souza</h3>
+<div class="flex items-center gap-1 text-text-secondary text-sm">
+<span class="material-symbols-outlined text-[16px]">flight_takeoff</span>
+<span>São Paulo</span>
+<span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+<span>Paris</span>
+</div>
+</div>
+</div>
+<div class="flex gap-1">
+<span class="material-symbols-outlined text-primary text-[20px] fill-1">star</span>
+<span class="material-symbols-outlined text-primary text-[20px] fill-1">star</span>
+<span class="material-symbols-outlined text-primary text-[20px] fill-1">star</span>
+<span class="material-symbols-outlined text-primary text-[20px] fill-1">star</span>
+<span class="material-symbols-outlined text-primary text-[20px] fill-1">star</span>
+</div>
+<p class="text-gray-300 text-base leading-relaxed flex-grow italic">
+                            "Muita segurança ao processo. A equipe foi impecável em cada detalhe da documentação. Me senti acolhida e tranquila sabendo que meu pet estava em boas mãos."
+                        </p>
+<div class="pt-4 border-t border-white/5 flex justify-between items-center text-text-secondary text-sm">
+<span>Viajou com: <strong class="text-white">Luna (Golden)</strong></span>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]">thumb_up</span>
+<span>12</span>
+</div>
+</div>
+</div>
+<!-- Review Card 2 -->
+<div class="min-w-[300px] md:min-w-[380px] max-w-[400px] flex-shrink-0 snap-center bg-card-dark border border-white/5 rounded-2xl p-8 flex flex-col gap-6 shadow-xl hover:border-primary/30 transition-colors duration-300">
+<div class="flex items-center gap-4">
+<div class="relative">
+<div class="bg-center bg-no-repeat bg-cover rounded-full w-14 h-14 ring-2 ring-primary/20" data-alt="Portrait of Carlos Mendes" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBX-WzjYzRXAGjTXjnNEhPYyyABrK65q50U7jW3bbfgjBKJDcnBEFVx341SLqa2wlDm_NY22Fgrw0blUVdVMxTzwEtFFQjPOaO_zgHkoj0rNev0qpkZJ6bZQb2OJAKSfJ9VwUe3G4hSJjKG6Tuj2gADbQLYNmr9bpi4SkOTuQhiDesB-eknyNgxvIe8CscyKf2wIx3HiedHriQLlEpsldNtxbgsDNTjp6359eNPJjoIFNV4OHgl-yqV095NPUJCcpyuP_UY835mVB0");'>
+</div>
+<div class="absolute -bottom-1 -right-1 bg-primary text-background-dark rounded-full p-1 flex items-center justify-center w-6 h-6 shadow-sm">
+<span class="material-symbols-outlined text-[14px]">pets</span>
+</div>
+</div>
+<div>
+<h3 class="text-white text-lg font-bold leading-tight">Carlos Mendes</h3>
+<div class="flex items-center gap-1 text-text-secondary text-sm">
+<span class="material-symbols-outlined text-[16px]">flight_takeoff</span>
+<span>Rio</span>
+<span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+<span>Lisboa</span>
+</div>
+</div>
+</div>
+<div class="flex gap-1">
+<span class="material-symbols-outlined text-primary text-[20px] fill-1">star</span>
+<span class="material-symbols-outlined text-primary text-[20px] fill-1">star</span>
+<span class="material-symbols-outlined text-primary text-[20px] fill-1">star</span>
+<span class="material-symbols-outlined text-primary text-[20px] fill-1">star</span>
+<span class="material-symbols-outlined text-primary text-[20px] fill-1">star</span>
+</div>
+<p class="text-gray-300 text-base leading-relaxed flex-grow italic">
+                            "Super profissional e gentil com meu filho pet. Fiquei muito tranquilo durante todo o voo. O cuidado com o conforto dele fez toda a diferença para nós."
+                        </p>
+<div class="pt-4 border-t border-white/5 flex justify-between items-center text-text-secondary text-sm">
+<span>Viajou com: <strong class="text-white">Thor (Bulldog)</strong></span>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]">thumb_up</span>
+<span>8</span>
+</div>
+</div>
+</div>
+<!-- Review Card 3 -->
+<div class="min-w-[300px] md:min-w-[380px] max-w-[400px] flex-shrink-0 snap-center bg-card-dark border border-white/5 rounded-2xl p-8 flex flex-col gap-6 shadow-xl hover:border-primary/30 transition-colors duration-300">
+<div class="flex items-center gap-4">
+<div class="relative">
+<div class="bg-center bg-no-repeat bg-cover rounded-full w-14 h-14 ring-2 ring-primary/20" data-alt="Portrait of Fernanda Oliveira" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBdu_VHMMgSso6Zc1pCGSg7Y-jiX_HZAyl-3RAnRh8McZ1boS8wgcb1jRO62kyMs0YId7oFKydO_KRsOpVgWTqMLzfF_JdWgCVcOpro_bUJwXV1qOlzMJlkYBf7QDL5qE12XfCYulypJVG7HuJiS61ZBREu9yN1POgBLAzwjC_xTGc5SgwvzK9s2Nz2EsDPSP7FjFF5d6bJxDEca-h1tDOYC31s6BcMNKtDwdTq-OWB4avwfWYxC0t1mUeK-TDrF3sz6MpTey8kt2A");'>
+</div>
+<div class="absolute -bottom-1 -right-1 bg-primary text-background-dark rounded-full p-1 flex items-center justify-center w-6 h-6 shadow-sm">
+<span class="material-symbols-outlined text-[14px]">pets</span>
+</div>
+</div>
+<div>
+<h3 class="text-white text-lg font-bold leading-tight">Fernanda Oliveira</h3>
+<div class="flex items-center gap-1 text-text-secondary text-sm">
+<span class="material-symbols-outlined text-[16px]">flight_takeoff</span>
+<span>Miami</span>
+<span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+<span>SP</span>
+</div>
+</div>
+</div>
+<div class="flex gap-1">
+<span class="material-symbols-outlined text-primary text-[20px] fill-1">star</span>
+<span class="material-symbols-outlined text-primary text-[20px] fill-1">star</span>
+<span class="material-symbols-outlined text-primary text-[20px] fill-1">star</span>
+<span class="material-symbols-outlined text-primary text-[20px] fill-1">star</span>
+<span class="material-symbols-outlined text-primary text-[20px] fill-1">star</span>
+</div>
+<p class="text-gray-300 text-base leading-relaxed flex-grow italic">
+                            "Foi tudo perfeito, sem erro. Chegamos ao destino sem nenhuma surpresa desagradável. A assessoria burocrática foi essencial para nossa mudança."
+                        </p>
+<div class="pt-4 border-t border-white/5 flex justify-between items-center text-text-secondary text-sm">
+<span>Viajou com: <strong class="text-white">Mia (Gata)</strong></span>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]">thumb_up</span>
+<span>15</span>
+</div>
+</div>
+</div>
+<!-- Review Card 4 -->
+<div class="min-w-[300px] md:min-w-[380px] max-w-[400px] flex-shrink-0 snap-center bg-card-dark border border-white/5 rounded-2xl p-8 flex flex-col gap-6 shadow-xl hover:border-primary/30 transition-colors duration-300">
+<div class="flex items-center gap-4">
+<div class="relative">
+<div class="bg-center bg-no-repeat bg-cover rounded-full w-14 h-14 ring-2 ring-primary/20" data-alt="Portrait of Roberto Lima" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDf5JOnofxuqWplayKKVJTEEHHK7HiJaqezWJ_PawS8fovpdLe8vLWIEMpp5Z1O_QYnHm_3omFmqN-7aXQnZD8kGwAnQhKvQSzl0WZ5FdXUkzIDoN5J5aZUcAy9td8rWJfs8pUhuow6v8ah7B520D_Cycg3YxYouxrJkQ6vrBkkLBVx_RM1Mdu55SrPnBhjxauA9o2fXJaED1jLwZt8GTzOZ9c7BGpnZ_KIlZDlDMzpnD_1I3Kn2pvGUl8bWQ9Xu_1qiocjkGYZi3I");'>
+</div>
+<div class="absolute -bottom-1 -right-1 bg-primary text-background-dark rounded-full p-1 flex items-center justify-center w-6 h-6 shadow-sm">
+<span class="material-symbols-outlined text-[14px]">pets</span>
+</div>
+</div>
+<div>
+<h3 class="text-white text-lg font-bold leading-tight">Roberto Lima</h3>
+<div class="flex items-center gap-1 text-text-secondary text-sm">
+<span class="material-symbols-outlined text-[16px]">flight_takeoff</span>
+<span>Londres</span>
+<span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+<span>Brasília</span>
+</div>
+</div>
+</div>
+<div class="flex gap-1">
+<span class="material-symbols-outlined text-primary text-[20px] fill-1">star</span>
+<span class="material-symbols-outlined text-primary text-[20px] fill-1">star</span>
+<span class="material-symbols-outlined text-primary text-[20px] fill-1">star</span>
+<span class="material-symbols-outlined text-primary text-[20px] fill-1">star</span>
+<span class="material-symbols-outlined text-primary text-[20px] fill-1">star</span>
+</div>
+<p class="text-gray-300 text-base leading-relaxed flex-grow italic">
+                            "Esteve presente em cada etapa do processo. O suporte via WhatsApp foi fundamental para nós. Recomendo de olhos fechados para quem quer segurança."
+                        </p>
+<div class="pt-4 border-t border-white/5 flex justify-between items-center text-text-secondary text-sm">
+<span>Viajou com: <strong class="text-white">Max (Border Collie)</strong></span>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]">thumb_up</span>
+<span>10</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Gradient Fade on Right (optional visual cue) -->
+<div class="absolute top-0 right-0 h-full w-24 bg-gradient-to-l from-background-dark to-transparent pointer-events-none hidden md:block"></div>
+</div>
+<!-- CTA Section -->
+<div class="mt-20 md:mt-32 w-full max-w-5xl mx-auto">
+<div class="bg-gradient-to-r from-[#2f2b1d] to-[#221e10] rounded-3xl p-8 md:p-12 lg:p-16 border border-white/5 relative overflow-hidden">
+<!-- Decorative Background Elements -->
+<div class="absolute top-0 right-0 w-64 h-64 bg-primary/5 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2"></div>
+<div class="absolute bottom-0 left-0 w-64 h-64 bg-primary/5 rounded-full blur-3xl translate-y-1/2 -translate-x-1/2"></div>
+<div class="relative z-10 flex flex-col md:flex-row items-center justify-between gap-8 text-center md:text-left">
+<div class="flex flex-col gap-4 max-w-xl">
+<h2 class="text-3xl md:text-4xl font-bold text-white tracking-tight">
+                                Pronto para viajar com seu pet?
+                            </h2>
+<p class="text-text-secondary text-lg">
+                                Garanta a segurança e tranquilidade que sua família merece. Comece sua consultoria personalizada hoje mesmo.
+                            </p>
+</div>
+<div class="flex-shrink-0">
+<button class="group relative inline-flex items-center justify-center px-8 py-4 font-bold text-background-dark transition-all duration-200 bg-primary rounded-xl hover:bg-[#ffe14d] hover:shadow-[0_0_20px_rgba(244,192,37,0.3)] focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-background-dark focus:ring-primary">
+<span class="mr-2 text-lg">Iniciar consultoria</span>
+<span class="material-symbols-outlined transition-transform duration-300 group-hover:translate-x-1">arrow_forward</span>
+</button>
+<p class="mt-3 text-xs text-center md:text-right text-text-secondary/60">
+                                Atendimento exclusivo e personalizado.
+                            </p>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+
+<div class="relative flex flex-col w-full overflow-x-hidden">
+
+</body></html>
